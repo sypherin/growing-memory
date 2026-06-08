@@ -1,0 +1,15 @@
+# private validation (uses Zach's confidential transcripts — never publish)
+benchmark/real_transcripts.py
+# data + artifacts
+data/
+*.db
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+# SQuAD dataset is downloaded on demand, not committed (4MB+)
+squad_dev.json
+*.json.bak

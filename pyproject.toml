@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "growing-memory"
+version = "0.1.0"
+description = "Long-term memory for LLM apps — application-layer Memory Caching (Behrouz et al., 2026, arXiv:2602.24281)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Zachary Aw", email = "hello@altronis.sg" }]
+keywords = [
+    "memory-caching", "growing-memory", "llm", "long-term-memory",
+    "long-context", "rag", "subquadratic", "titans", "context-compression",
+    "chatbot-memory", "kv-cache", "arxiv-2602.24281",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Intended Audience :: Developers",
+]
+dependencies = []  # core is pure stdlib
+
+[project.optional-dependencies]
+demo = ["sentence-transformers>=2.2"]
+
+[project.urls]
+Homepage = "https://github.com/sypherin/growing-memory"
+Paper = "https://arxiv.org/abs/2602.24281"
+
+[tool.setuptools]
+packages = ["growing_memory"]
